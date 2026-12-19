@@ -1,0 +1,5 @@
+mode,header_break_pct,payload_tamper_pct,log_drop_pct,total_detected_pct
+none,0.0,0.0,0.0,0.0
+header_only,100.0,0.0,0.0,34.0
+header_xor,100.0,100.0,100.0,100.0
+header_merkle,100.0,100.0,100.0,100.0
